@@ -1,7 +1,4 @@
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="Space Banner" />
-</div>
-# hi there, I'm murillo kossobuski 👋
+hi there, I'm murillo kossobuski 👋
 
 🎓 **ciência da computação** na **UTFPR**  
 🔬 pesquisador de Iniciação Científica em **Inteligência Artificial & Machine Learning**  
