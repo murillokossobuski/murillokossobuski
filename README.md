@@ -1,7 +1,7 @@
 hi there, I'm murillo kossobuski 👋
 
 🎓 **ciência da computação** na **UTFPR**  
-🔬 pesquisador de Iniciação Científica em **Inteligência Artificial & Machine Learning**  
+🧑🏻‍💻 pesquisador de Iniciação Científica em **Inteligência Artificial & Machine Learning**  
 🌌 focado em **IA Explicável (XAI)** aplicada à Astronomia  
 
 ---
