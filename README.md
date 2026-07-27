@@ -11,7 +11,7 @@ hi there, I'm murillo kossobuski 👋
 > **IA Explicável aplicada à Classificação de Exoplanetas Habitáveis**  
 > *Orientação: Profa. Dra. Marcella Scoczynski*
 
-Aplicação de técnicas avançadas de Ciência de Dados e Machine Learning com foco em **rigor metodológico, interpretabilidade de modelos e astronomia**:
+Aplicação de técnicas de Ciência de Dados e Machine Learning com foco em **interpretabilidade de modelos e astronomia**:
 * **Prevenção de Data Leakage:** Correção de vazamento de dados no pipeline para garantir modelos estatisticamente confiáveis.
 * **Feature Engineering & Seleção de Atributos:** Remoção de variáveis com alta multicolinearidade (>95%) e vazamento do alvo (target leakage).
 * **IA Explicável (XAI):** Uso da biblioteca **SHAP** (*SHapley Additive exPlanations*) e *Feature Importance* para interpretar o peso de variáveis astronômicas (como fluxo estelar e período orbital) na preditividade do modelo.
