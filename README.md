@@ -1,3 +1,6 @@
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="Space Banner" />
+</div>
 # hi there, I'm murillo kossobuski 👋
 
 🎓 **ciência da computação** na **UTFPR**  
@@ -6,7 +9,7 @@
 
 ---
 
-### 🔬 projeto em destaque | Iniciação Científica
+### 🛸 projeto em destaque | Iniciação Científica
 
 > **IA Explicável aplicada à Classificação de Exoplanetas Habitáveis**  
 > *Orientação: Profa. Dra. Marcella Scoczynski*
