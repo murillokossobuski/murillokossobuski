@@ -1,12 +1,12 @@
-# Hi there, I'm Murillo Kossobuski 👋
+# hi there, I'm murillo kossobuski 👋
 
-🎓 **Ciência da Computação** na **UTFPR**  
-🔬 Pesquisador de Iniciação Científica em **Inteligência Artificial & Machine Learning**  
-🌌 Focado em **IA Explicável (XAI)** aplicada à Astronomia  
+🎓 **ciência da computação** na **UTFPR**  
+🔬 pesquisador de Iniciação Científica em **Inteligência Artificial & Machine Learning**  
+🌌 focado em **IA Explicável (XAI)** aplicada à Astronomia  
 
 ---
 
-### 🔬 Projeto de Destaque | Iniciação Científica
+### 🔬 Projeto em Destaque | Iniciação Científica
 
 > **IA Explicável aplicada à Classificação de Exoplanetas Habitáveis**  
 > *Orientação: Profa. Dra. Marcella Scoczynski*
@@ -33,9 +33,6 @@ Aplicação de técnicas avançadas de Ciência de Dados e Machine Learning com 
 
 ### 📬 Conecte-se comigo
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:murillokossobuski@alunos.utfpr.edu.br)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/murillokossobuski/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:murilxcx@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/murillo-kossobuski-166089347/)
 
----
-
-✨ *Desenvolvendo soluções em IA com foco em interpretabilidade, Ciência de Dados e rigor científico.*
