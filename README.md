@@ -7,11 +7,10 @@
 
 <img src="assets/avatar.png" alt="Murillo Kossobuski" width="130">
 
-# ✦ Murillo Kossobuski ✦
+<h3>✦ Murillo Kossobuski ✦</h3>
 
-<img src="assets/terms.svg" width="700" alt="Explainable AI · Trustworthy AI · Large Language Models · Astronomy"/>
-
-### Computer Science @ UTFPR
+`Explainable AI · Trustworthy AI · Large Language Models · Astronomy`<br>
+**Computer Science @ UTFPR**<br>
 *(Federal University of Technology – Paraná)*
 
 </div>
