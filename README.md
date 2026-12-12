@@ -1,15 +1,15 @@
 <div align="center">
 
-<img src="galaxy-banner.svg" width="100%" alt="Galaxy"/>
+<img src="assets/galaxy-banner.svg" width="100%" alt="Galaxy"/>
 
 <br>
 <br>
 
-<img src="avatar.png" alt="Murillo Kossobuski" width="130">
+<img src="assets/avatar.png" alt="Murillo Kossobuski" width="130">
 
 # ✦ Murillo Kossobuski ✦
 
-<img src="terms.svg" width="700" alt="Explainable AI · Trustworthy AI · Large Language Models · Astronomy"/>
+<img src="assets/terms.svg" width="700" alt="Explainable AI · Trustworthy AI · Large Language Models · Astronomy"/>
 
 ### Computer Science @ UTFPR
 *(Federal University of Technology – Paraná)*
@@ -50,7 +50,7 @@ Artificial Intelligence · Machine Learning · Explainable AI · Data Science ·
 
 <div align="center">
 
-<img src="tech-stack.svg" width="100%" alt="Tech stack: C, Java, Python, scikit-learn, pandas, NumPy, SHAP"/>
+<img src="assets/tech-stack.svg" width="100%" alt="Tech stack: C, Java, Python, scikit-learn, pandas, NumPy, SHAP"/>
 
 </div>
 
@@ -60,8 +60,8 @@ Artificial Intelligence · Machine Learning · Explainable AI · Data Science ·
 
 <div align="center">
 
-<a href="http://lattes.cnpq.br/1794080248848649"><img src="btn-lattes.svg" height="46" alt="Lattes"/></a>&nbsp;&nbsp;
-<a href="mailto:murillokossobuski@alunos.utfpr.edu.br"><img src="btn-email.svg" height="46" alt="Email"/></a>&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/murillo-kossobuski-166089347/"><img src="btn-linkedin.svg" height="46" alt="LinkedIn"/></a>
+<a href="http://lattes.cnpq.br/1794080248848649"><img src="assets/btn-lattes.svg" height="46" alt="Lattes"/></a>&nbsp;&nbsp;
+<a href="mailto:murillokossobuski@alunos.utfpr.edu.br"><img src="assets/btn-email.svg" height="46" alt="Email"/></a>&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/murillo-kossobuski-166089347/"><img src="assets/btn-linkedin.svg" height="46" alt="LinkedIn"/></a>
 
 </div>
