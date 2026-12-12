@@ -10,6 +10,7 @@
 <h3>✦ Murillo Kossobuski ✦</h3>
 
 `Explainable AI · Trustworthy AI · Large Language Models · Astronomy`<br>
+
 **Computer Science @ UTFPR**<br>
 *(Federal University of Technology – Paraná)*
 
